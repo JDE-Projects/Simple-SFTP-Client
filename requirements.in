@@ -14,7 +14,7 @@ truststore==0.10.4
 # dependencies.
 paramiko==5.1.0
 cryptography==50.0.2
-bcrypt==5.0.0
+bcrypt==5.1.0
 PyNaCl==1.6.2
 
 # Optional "remember password" through Windows Credential Manager.
